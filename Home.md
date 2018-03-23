@@ -1,4 +1,4 @@
-This tool provides a convenient way to use the wrap function of the [@ftp://ftp.gnu.org/old-gnu/Manuals/ld-2.9.1/html_node/ld_3.html linker], 
+This tool provides a convenient way to use the wrap function of the [linker](ftp://ftp.gnu.org/old-gnu/Manuals/ld-2.9.1/html_node/ld_3.html), 
 though currently only `ld` is supported.
 This means that a function call can be intercepted and redirected during link time. This tool will take care of the name mangling, that makes the pure `wrap` functionality difficult to use with C++. 
 
