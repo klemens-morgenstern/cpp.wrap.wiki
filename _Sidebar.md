@@ -15,7 +15,7 @@
   * [Header](https://github.com/klemens-morgenstern/cpp.wrap/wiki/Reference#header-cppwraphpp)
     * [`CPP_WRAP_FN`](https://github.com/klemens-morgenstern/cpp.wrap/wiki/Reference#macro-cpp_wrap_fn)
     * [`CPP_WRAP_MEM`](https://github.com/klemens-morgenstern/cpp.wrap/wiki/Reference#macro-cpp_wrap_mem)
-    * [`CPP_WRAP_STATIC_MEM](https://github.com/klemens-morgenstern/cpp.wrap/wiki/Reference#macro-cpp_wrap_static_mem)
+    * [`CPP_WRAP_STATIC_MEM`](https://github.com/klemens-morgenstern/cpp.wrap/wiki/Reference#macro-cpp_wrap_static_mem)
     * [`CPP_WRAP_FN_FIX`](https://github.com/klemens-morgenstern/cpp.wrap/wiki/Reference#macro-cpp_wrap_fn_fix)
     * [`CPP_WRAP_MEM_FIX`](https://github.com/klemens-morgenstern/cpp.wrap/wiki/Reference#macro-cpp_wrap_mem_fix)
     * [`CPP_WRAP_STATIC_MEM_FIX`](https://github.com/klemens-morgenstern/cpp.wrap/wiki/Reference#macro-cpp_wrap_static_mem_fix)
