@@ -1,4 +1,4 @@
-#Symbols in C
+# Symbols in C
 
 To explain the implementation we'll go through the previously named example, but regard is as C, so we have no name mangling.
 
@@ -33,7 +33,7 @@ This will yield us the following entry points for our binary.
 **As noted before: gcc does only allow this wrapping when the symbol has externa linkage, i.e. is defined in another compile unit.**
 
 
-#Mangled names
+# Mangled names
 
 With C++ the names become mangled, so overloading is possible. To give a few examples, let's see how those symbols look:
 
@@ -50,7 +50,7 @@ It is obviously possible to do this manually, but this will be hard to maintain,
 
 We provide a solution to this problem, by letting the compiler generate as much information as possible and letting our tool connect the dots.
 
-#What this tool does
+# What this tool does
 
 This tool provides a header to declare wrapping functions which will generate an exported symbol our tool uses to generate the required wrapping function, 
 that connects to the stub.
