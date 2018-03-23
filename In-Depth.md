@@ -56,9 +56,6 @@ This also means that a link to the original function will be created, so there's
 
 **Trying to construct several objects with 'CPP_WRAP_FN' will cause an exception.**
 
-[endsect]
-
-
 # Fixed Wraps
 
 The fix wraps have a post-fix `_FIX` wrap using global functions at compile-time.
