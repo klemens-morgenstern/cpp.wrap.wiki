@@ -344,7 +344,7 @@ CPP_WRAP_FN_FIX(unscoped_fun, double, (const int & val))
 }
 ```
 
-## Macro CPP_WRAP_MEM_FIX]
+## Macro CPP_WRAP_MEM_FIX
 
 
 ### Synopsis
