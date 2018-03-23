@@ -14,7 +14,7 @@ void bar(int i) { }
 
 If we compile and link those two source files into a `result.lib` the entry points will look like this:
 
-![basics-foo-bar](./images/basics-foo-bar.svg)
+![basics-foo-bar](./images/basics-foo-bar.png)
 
 Now when we want to wrap a function in C we can use the name directly, i.e. pass `--wrap=bar` to the linker. So our stub will look like this:
 
@@ -28,7 +28,7 @@ void __wrap__bar(int val) {printf("Hello world %i\n", val);};
 
 This will yield us the following entry points for our binary.
 
-![](./images/basics-foo-bar-wrap.svg)
+![](./images/basics-foo-bar-wrap.png)
 
 **As noted before: gcc does only allow this wrapping when the symbol has externa linkage, i.e. is defined in another compile unit.**
 
@@ -84,7 +84,7 @@ CPP_WRAP_FN_FIX(bar, void, (int val))
 
 Now the build process will look like this[footnote Please note that you can let cpp-wrap call `nm` as well.]
 
-![](./images/basics-cpp-steps.svg)
+![](./images/basics-cpp-steps.png)
 
 
 *The header uses `__CPP__` as a seperator, which means that this byte sequence must not be part of your identifiers.*
