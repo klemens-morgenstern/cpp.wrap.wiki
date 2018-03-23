@@ -39,7 +39,7 @@ cpp-wrap foo.o
 
 The second version is the short form.
 
-# Config files / Response file
+## Config files / Response file
 
 The tool supports two ways to get additional parameters passed from a file. One is the response file, which is verbatim the same as passed as the parameters.
 
